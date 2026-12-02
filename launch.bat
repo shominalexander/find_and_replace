@@ -4,7 +4,9 @@ rustc source.rs
 
 pause
 
-source.exe "sii" "C:\Mods\ATS\Work\Parts\def\vehicle\truck\common\engine\handmade\tuning" "" "" "" "price" "0" "" ""
+timeout /t 2
+
+source.exe "sii" "C:\myData\mod\ets\current\parts\def\vehicle\truck" "3" "(R+3)x2+3x2" "" "" "" "" "" "" "" "" "(R+6)x2" "0" "" ""
 
 pause
 
